@@ -1,0 +1,10 @@
+{
+    "name": "Usina Boa Vista",
+    "short_name": "UBV",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#000000",
+    "description": "Aplicativo de consulta de Treinamentos.",
+    "orientation": "natural"
+}
