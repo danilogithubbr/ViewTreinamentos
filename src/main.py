@@ -1,4 +1,5 @@
 import flet as ft
+import os
 from pages.consulta_page import consulta_page
 from models.database import init_database
 
@@ -9,7 +10,8 @@ def main(page: ft.Page):
     consulta_page(page)
 
 if __name__ == "__main__":
-    ft.app(target=main, assets_dir="assets", view=ft.AppView.WEB_BROWSER)
+    port = int(os.environ.get("PORT", 8000))
+    ft.app(target=main, assets_dir="assets", view=ft.AppView.WEB_BROWSER, port=port, host="0.0.0.0")
 
 
 
